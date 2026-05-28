@@ -1,0 +1,158 @@
+<html>
+
+<head>
+    <title>Madre Miel GT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="recursos/estilo.css" rel="stylesheet" />
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #F5F5DC;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-warning" href="#">Madre Miel</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link text-white small bg-transparent border-0" data-bs-toggle="modal" data-bs-target="#modalHistoria">Historia</button>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning fw-bold" href="#">¡Hacer Pedido!</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row" id="inicio">
+            <div class="col-md-12 bg-warning">
+                <h1>Pagina oficial de Madre Miel </h1>
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-md-9">
+                <h3>La historia de Madre Miel</h3>
+                <img src="https://img-global.cpcdn.com/recipes/26329c2271a542f8/1200x630cq80/photo.jpg" class="img-fluid mt-2" alt="Portada Madre Miel">
+            </div>
+
+            <div class="col-md-3">
+                <h4>
+                    <hr>
+                    <img src="MadreMiel.jpeg" class="img-fluid rounded-circle shadow mt-3 mb-3" alt="Logo Madre Miel" />
+                    <div id="mensaje">
+                        <strong>Ubicación: </strong> Condado Santa Marta Barberena
+                        <br>
+                        <div>
+
+                        </div>
+                    </div>
+                </h4>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-12 text-center">
+                <h2>Roles para Hoy</h2>
+            </div>
+        </div>
+
+        <div class="row mt-2">
+            <div class="col-md-3 text-center">
+                <div class="card p-2">
+                    <img src="https://cdn7.kiwilimon.com/recetaimagen/10374/640x640/3429.jpg.jpg" class="img-fluid" alt="Rol 1">
+                    <h5 class="mt-2"><strong>Rol de canela</strong></h5>
+                    <p class="mb-2">Q20.00</p>
+                    <div class="d-flex gap-2 mb-2">
+                        <input type="number" class="form-control form-control-sm text-center" value="1" min="1" style="width: 60px;">
+                        <button class="btn btn-warning btn-sm w-100 fw-bold btn-pedir">Pedir</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <div class="card p-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlq24eR5zil-CKZfypCJQKr4bOZ5zTcn5Zw&s" class="img-fluid" alt="Rol 2">
+                    <h5 class="mt-2"><strong>Blueberry</strong></h5>
+                    <p class="mb-2">Q25.00</p>
+                    <div class="d-flex gap-2 mb-2">
+                        <input type="number" class="form-control form-control-sm text-center" value="1" min="1" style="width: 60px;">
+                        <button class="btn btn-warning btn-sm w-100 fw-bold btn-pedir">Pedir</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <div class="card p-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3RF2-avy9Td5AFzvOaQknhOpAisu5ls5ljQ&s" class="img-fluid" alt="Rol 3">
+                    <h5 class="mt-2"><strong>Pecanas</strong></h5>
+                    <p class="mb-2">Q25.00</p>
+                    <div class="d-flex gap-2 mb-2">
+                        <input type="number" class="form-control form-control-sm text-center" value="1" min="1" style="width: 60px;">
+                        <button class="btn btn-warning btn-sm w-100 fw-bold btn-pedir">Pedir</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <div class="card p-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiXNI_-89iT1SifRCu7CHVjA_lEomyospcyA&s" class="img-fluid" alt="Rol 4">
+                    <h5 class="mt-2"><strong>Frutos rojos</strong></h5>
+                    <p class="mb-2">Q25.00</p>
+                    <div class="d-flex gap-2 mb-2">
+                        <input type="number" class="form-control form-control-sm text-center" value="1" min="1" style="width: 60px;">
+                        <button class="btn btn-warning btn-sm w-100 fw-bold btn-pedir">Pedir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <div class="modal fade" id="modalHistoria" tabindex="-1" aria-labelledby="modalHistoriaLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-white border-warning">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-warning" id="modalHistoriaLabel">Nuestra Historia</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-toggle="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Hola a todos Madre Miel nace como un emprendimiento de una chica apasionada por los negocios y con ganas de salir adelante y es haci que en abril nace officially Madre Miel con una idea ambiciosa ser la distribuidora numero 1 de roles de canela haciendolos con amor en cada rol y llevandolos a la puerta de tu casa siempre calientes y deliciosos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $('.btn-pedir').click(function() {
+                var tarjeta = $(this).closest('.card');
+                var nombreRol = tarjeta.find('h5 strong').text();
+                var cantidad = tarjeta.find('input[type="number"]').val();
+                
+                alert('Pedido recibido Vas a pedir ' + cantidad + ' ' + nombreRol + ' Gracias por comprar en Madre Miel');
+            });
+        });
+    </script>
+</body>
+
+</html>
